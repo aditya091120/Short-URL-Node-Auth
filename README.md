@@ -142,7 +142,7 @@ http://localhost:8001
 **Aditya Raj Singh**
 
 - GitHub: [aditya091120](https://github.com/aditya091120)
-- LinkedIn: [Aditya Raj]([https://www.linkedin.com/in/ad483333a/](https://www.linkedin.com/in/aditya-raj-singh-aa483333a/))
+- LinkedIn: [Aditya Raj](https://www.linkedin.com/in/aditya-raj-singh-aa483333a/)
 
 ---
 
